@@ -53,6 +53,7 @@
       "default": "./dist/browser/pako_deflate.umd.min.js"
     },
     "./browser/inflate": {
+      "types": "./dist/pako.d.ts",
       "import": "./dist/browser/pako_inflate.esm.min.mjs",
       "require": "./dist/browser/pako_inflate.umd.min.js",
       "default": "./dist/browser/pako_inflate.umd.min.js"
